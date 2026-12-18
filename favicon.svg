@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-770,0)">
+        <rect id="Artboard2" x="770" y="0" width="48" height="48" style="fill:none;"/>
+        <clipPath id="_clip1">
+            <rect id="Artboard21" affinity:id="Artboard2" x="770" y="0" width="48" height="48"/>
+        </clipPath>
+        <g clip-path="url(#_clip1)">
+            <g transform="matrix(0.066667,0,0,0.066667,770,0)">
+                <rect x="0" y="0" width="720" height="720" style="fill:rgb(3,6,15);"/>
+            </g>
+            <g transform="matrix(0.066667,0,0,0.066667,770,0)">
+                <g transform="matrix(15,-0,-0,15,0,0)">
+                    <use xlink:href="#_Image2" x="0" y="0" width="48px" height="48px"/>
+                </g>
+                <g transform="matrix(1,0,0,1,90.71884,287.291011)">
+                    <text kerning="0" x="133.051px" y="247.147px" style="font-family:'Arial-BlackItalic', 'Arial Black', sans-serif;font-style:italic;font-size:500px;font-kerning:none;fill:url(#_Linear3);">t</text>
+                </g>
+            </g>
+            <g id="stripe-white-paper-texture-background_1373-115.png" transform="matrix(0.064865,0,0,0.064865,770,6.810811)">
+                <g transform="matrix(15.416667,-0,-0,15.416667,0,-105)">
+                    <use xlink:href="#_Image4" x="8" y="6" width="32px" height="36px"/>
+                </g>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <image id="_Image2" width="48px" height="48px" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAB+UlEQVRoge2ZW5bDIAiGidPdzzJmofRhaqoEBARbe07/hzYJBjBevhiP3z/8gUbH8TxGbAwIAI3tuBwkCf9DcflccgKAYvJZnTY3o1Q4KK9fUwUk56sq4dGlArWJaFOddqF8hjhf7TXOfrM66uzQd/3ZSliHz8h/qQXEJ25siRlJPkb5UHvRmmgmgZCUfFyzEFuh5KyR/HtlnoWQnmQO3sC9Zg5QwIQjS7E8ZdHJgS0mfqI4BxKTeR8H9NxYfTkAO3Kg9R/mgOVisBYnByb9sGNACnSwJ5BWiRnZOMAFWtR/PC3h58DFQ+juFMkcOH+IXTmPiH31SuNA0+/348Agia4lktfEo5gj/6290A8P5ihKkAxZ3ub9HJgqpN8ujTlNzzFAOzYTSDSv4MAoYGMrnQflvecVs6Y05rhkEADKDnN5J2c+Vw4ofuiUtpwDip3ngBYIH12w4cKMzBwY2GwckK4veokzcwAtHJhIIEtzHAgscGakznDKE+ZBxrThysqorgd9yv5dCF7bItayegV24wRRnAOJFWQX8cJx1a2zGOd1xMFemkNDDpD1h2Qr9Z3CugI7ryc8+ZFvkTM134ctxoEV40NZNPnWAztwQJF9f+CdHBjoszmA0e9CG+i7T2wpH9W2+wOSPnp/QMtH3R/owGYhSaK8a2IEgDt0yWdn+La7lAAAAABJRU5ErkJggg=="/>
+        <linearGradient id="_Linear3" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-360.572562,360.572562,0,269.28116,252.739558)"><stop offset="0" style="stop-color:rgb(31,77,255);stop-opacity:1"/><stop offset="1" style="stop-color:white;stop-opacity:1"/></linearGradient>
+        <image id="_Image4" width="32px" height="36px" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAkCAYAAADo6zjiAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAC60lEQVRYhe2Xz2sTQRTHP5Ok7aYbqUkkECtqY/FHRQV7KhXRgxdv3rUXpdhalPSiEES9Cuo/4Ek8KJ7Ek+BNEW1tWkHaYLUq2jaNv7ptUpNNk/GQrElawdk0pSg+GHb3sbPfz7557zEj6jQfgGSNzLGW4hbAmtp/gJoDCCFsve+qlbCue+g53Y2UkmvXbyjPW3EEdN1DONzP6KthrlyO8ObtO1vzq46Arns4ebKbc2d78Pt9AGQXYWBwcPUBTnSd4mLkPBv8PiSQyxX80/EEiZnp1QVwOhxEIhfw+rzklrSw5wNRcrn86gIEN7Xg8XjJmIAAJFiJ/2wgavdz6gB95yI0N28iGAxSUWll94cPHSYUagUgGh3i3p2btQFwOl2cOdNLY6MGEhbzJW1pXSV0dnZw4EAHUsL4+ITSjykBbGlpQ0qNVIqKP2bpoyw5RoZf1A5gx+526htKYlbuCUpR+MUgwSEgNqaWD0oAO3ftI21WCkoBoigmJRUJORp7w0LKUAIQdZrvj/uBdU0B6uvdHDl6gv5wGFgSBQFdx4+RiH8AwDR/MG8klACUImB9bPPmLWgNBUFZVn5zcylir54gpb0eoAxgWdvuvfxIL/c/fjpSlbgtgAatCf/WVhKZ5Yk3EB2pStwWQHOonbwbEGXVUKR4HRtefYDgtv3MLBTurcZjkbwfV6v5FQEEQnuYTZYArGVIzhokZyerBlDekARat2MKyArIAOniQNPQ9AAWmsOl2QJQ6gNCOOm9NYXTVRawsraYyy7y9dN71gc38uBqH5Nj95UBlJZASsnnKQPd6y/5KjhcNG5oxczCl4/2dkSKS5Bn9OkjDBOMbGHMF4dhwpxZuE5OzZBJTtkCUE7CsYeXcG89iNsbLDhEWTUULR61vyFxOl3uyyovysUF4kO3yaR1ctJNvk4nmxOkvn1hbnqC7x9GSby8i2nEbAEoJeHvzVEMQXUt2LIVHEzyNTlX/3tnw78SwN5xtsb2E8CiAD8xWFpJAAAAAElFTkSuQmCC"/>
+    </defs>
+</svg>
