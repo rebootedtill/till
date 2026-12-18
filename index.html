@@ -1,0 +1,66 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>till.exe</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root{--c:#1ec8ff;--b:#1f4dff;--p:#ff3fb4}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;color:#dff6ff;font:13px/1.4 Verdana,Tahoma,sans-serif;padding:28px 16px 40px;
+background:radial-gradient(circle at 80% 10%,rgba(31,77,255,.5),transparent 40%),radial-gradient(circle at 10% 90%,rgba(30,200,255,.25),transparent 40%),#03060f;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(transparent 0 2px,rgba(0,0,0,.35) 2px 3px);z-index:9}
+.rings{position:fixed;width:520px;height:520px;right:-140px;top:-120px;border-radius:50%;opacity:.5;background:repeating-radial-gradient(circle,transparent 0 22px,var(--c) 22px 24px);animation:spin 40s linear infinite}
+.rings.two{left:-180px;bottom:-200px;top:auto;right:auto;background:repeating-radial-gradient(circle,transparent 0 14px,var(--b) 14px 18px)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.star{position:fixed;color:var(--c);text-shadow:0 0 10px var(--c);animation:tw 2s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.2;transform:scale(.7)}}
+.wrap{max-width:900px;margin:0 auto;position:relative;z-index:2}
+h1{font:italic 900 clamp(48px,10vw,110px)/.85 "Arial Black",Impact,sans-serif;letter-spacing:-.04em;margin-bottom:18px;background:linear-gradient(#fff 30%,var(--c) 55%,var(--b));-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 14px rgba(30,200,255,.6))}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:12px}
+.box{border:1px solid var(--c);background:rgba(3,10,30,.75);margin-bottom:12px}
+.box h3{background:linear-gradient(90deg,var(--b),var(--c));color:#fff;font-size:11px;letter-spacing:.15em;text-transform:uppercase;padding:4px 8px;display:flex;justify-content:space-between}
+.box .in{padding:10px}
+.pfp{height:150px;display:grid;place-items:center;font-size:64px;background:repeating-radial-gradient(circle at 50% 120%,#041c4a 0 10px,#0a2f7a 10px 20px)}
+a{color:var(--c)}a:hover{color:var(--p)}
+ul{list-style:none;padding:0}li{padding:3px 0;border-bottom:1px dotted #1b3a6b}li:before{content:"★ ";color:var(--p)}
+.scr{height:46px;background:#000;border:1px inset #335;display:flex;align-items:center;padding:0 10px;overflow:hidden;white-space:nowrap;font-family:monospace;color:#7fffd4}
+.scr span{animation:mq 12s linear infinite;display:inline-block;padding-left:100%}
+@keyframes mq{to{transform:translateX(-100%)}}
+.ctl{display:flex;gap:8px;margin-top:8px}
+.ctl b{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;background:radial-gradient(circle at 35% 30%,#bfefff,var(--b) 60%,#061a5c);box-shadow:0 0 8px var(--c)}
+.bars{display:flex;gap:2px;align-items:end;height:30px;margin-left:auto}
+.bars i{width:5px;background:var(--c);animation:eq .6s ease-in-out infinite alternate}
+@keyframes eq{from{height:15%}to{height:100%}}
+.err{position:absolute;right:20px;top:90px;width:220px;background:#d4d0c8;color:#000;border:2px outset #fff;box-shadow:4px 4px 0 #000;transform:rotate(3deg);z-index:3}
+.err h4{background:linear-gradient(90deg,#0a246a,#3a6ea5);color:#fff;padding:3px 6px;font-size:11px}
+.err p{padding:10px;font-size:11px}
+.dot{color:#5f5;animation:tw 1s steps(2) infinite}
+.aka{color:var(--c);font-size:11px;letter-spacing:.1em}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.err{display:none}}
+@media print{body:before,.rings,.star{display:none}}
+</style></head><body>
+<div class="rings"></div><div class="rings two"></div>
+<div class="wrap">
+<h1>till</h1>
+<div class="err"><h4>till.exe</h4><p>⚠ Too many hobbies detected. Continue anyway?<br><br><u>OK</u> &nbsp; <u>Also OK</u></p></div>
+<div class="grid">
+<div>
+<div class="box"><h3>me <span>[x]</span></h3><div class="pfp">🎧</div><div class="in"><div class="aka">aka rebootedtill</div>Mood: <b>automating things</b><br><span class="dot">●</span> <span id="on">3</span> users online</div></div>
+<div class="box"><h3>find till</h3><div class="in"><ul>
+<li><a href="https://x.com/rebootedtill">twitter</a> @rebootedtill</li>
+<li><a href="https://www.tiktok.com/@jazevfx">tiktok</a> @jazevfx</li>
+<li><a href="https://github.com/rebootedtill">github</a></li>
+<li><a href="https://rebootedtill.straw.page/">strawpage</a></li></ul></div></div>
+</div>
+<div>
+<div class="box"><h3>now playing <span>▶</span></h3><div class="in"><div class="scr"><span>♪ Make Me (Franky Rizardo Remix) ♪ ~ on repeat ~</span></div>
+<div class="ctl"><b>◀◀</b><b>▶</b><b>▶▶</b><div class="bars"><i></i><i style="animation-delay:.2s"></i><i style="animation-delay:.4s"></i><i style="animation-delay:.1s"></i><i style="animation-delay:.3s"></i></div></div></div></div>
+<div class="box"><h3>about me</h3><div class="in">I spend two hours automating a five‑minute task. I can name your favourite typeface from across the room. Kiwi on pizza is good, actually.</div></div>
+<div class="box"><h3>things i made</h3><div class="in"><ul><li><a href="https://github.com/rebootedtill/NotionSync">NotionSync</a> — keeps Notion in sync</li><li><a href="https://github.com/rebootedtill/Pryas-Escape-Plan">Pryas Escape Plan</a> — a little game</li></ul></div></div>
+</div></div>
+<a href="/" style="font-size:11px">« back to the serious site</a>
+</div>
+<script>
+for(let i=0;i<14;i++){const s=document.createElement('div');s.className='star';s.textContent=Math.random()>.5?'★':'✦';Object.assign(s.style,{left:Math.random()*100+'vw',top:Math.random()*100+'vh',fontSize:8+Math.random()*22+'px',animationDelay:Math.random()*2+'s'});document.body.append(s)}
+// decorative counter (not a real visitor count)
+const on=document.getElementById('on');let n=2+Math.floor(Math.random()*5);on.textContent=n;setInterval(()=>{n=Math.max(1,n+(Math.random()<.5?-1:1));on.textContent=n},4000);
+</script>
+</body></html>
