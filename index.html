@@ -1,67 +1,117 @@
-<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>till.exe</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
 <style>
 :root{--c:#1ec8ff;--b:#1f4dff;--p:#ff3fb4}
 *{box-sizing:border-box;margin:0}
-body{min-height:100vh;color:#dff6ff;font:13px/1.4 Verdana,Tahoma,sans-serif;padding:28px 16px 40px;
-background:radial-gradient(circle at 80% 10%,rgba(31,77,255,.5),transparent 40%),radial-gradient(circle at 10% 90%,rgba(30,200,255,.25),transparent 40%),#03060f;overflow-x:hidden}
+html{overflow-x:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-height:100vh;color:#dff6ff;font:13px/1.4 Verdana,Tahoma,"Segoe UI",system-ui,sans-serif;padding:28px max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left));
+background:radial-gradient(circle at 80% 10%,rgba(31,77,255,.5),transparent 40%),radial-gradient(circle at 10% 90%,rgba(30,200,255,.25),transparent 40%),#03060f;overflow-x:hidden;position:relative}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(transparent 0 2px,rgba(0,0,0,.35) 2px 3px);z-index:9}
-.rings{position:fixed;width:520px;height:520px;right:-140px;top:-120px;border-radius:50%;opacity:.5;background:repeating-radial-gradient(circle,transparent 0 22px,var(--c) 22px 24px);animation:spin 40s linear infinite}
+.fx{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.rings{position:absolute;width:520px;height:520px;right:-140px;top:-120px;border-radius:50%;opacity:.5;background:repeating-radial-gradient(circle,transparent 0 22px,var(--c) 22px 24px);animation:spin 40s linear infinite}
 .rings.two{left:-180px;bottom:-200px;top:auto;right:auto;background:repeating-radial-gradient(circle,transparent 0 14px,var(--b) 14px 18px)}
 @keyframes spin{to{transform:rotate(360deg)}}
-.star{position:fixed;color:var(--c);text-shadow:0 0 10px var(--c);animation:tw 2s ease-in-out infinite alternate}
+.star{position:absolute;width:1em;height:1em;color:var(--c);filter:drop-shadow(0 0 6px var(--c));animation:tw 2s ease-in-out infinite alternate}
 @keyframes tw{to{opacity:.2;transform:scale(.7)}}
+svg.i{width:1em;height:1em;fill:currentColor;vertical-align:-.12em}
 .wrap{max-width:900px;margin:0 auto;position:relative;z-index:2}
-h1{font:italic 900 clamp(48px,10vw,110px)/.85 "Arial Black",Impact,sans-serif;letter-spacing:-.04em;margin-bottom:18px;background:linear-gradient(#fff 30%,var(--c) 55%,var(--b));-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 14px rgba(30,200,255,.6))}
+h1{display:inline-block;font:italic 400 clamp(56px,12vw,120px)/.9 "Archivo Black","Arial Black",sans-serif;letter-spacing:-.04em;margin-bottom:18px;padding-right:.08em;background:linear-gradient(#fff 30%,var(--c) 55%,var(--b));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;filter:drop-shadow(0 0 14px rgba(30,200,255,.6))}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:12px}
 .box{border:1px solid var(--c);background:rgba(3,10,30,.75);margin-bottom:12px}
-.box h3{background:linear-gradient(90deg,var(--b),var(--c));color:#fff;font-size:11px;letter-spacing:.15em;text-transform:uppercase;padding:4px 8px;display:flex;justify-content:space-between}
+.box h3{background:linear-gradient(90deg,var(--b),var(--c));color:#fff;font-size:11px;letter-spacing:.15em;text-transform:uppercase;padding:4px 8px;display:flex;justify-content:space-between;gap:8px}
+.box h3 span{font-weight:400;letter-spacing:.05em;text-transform:none;opacity:.85}
 .box .in{padding:10px}
-.pfp{height:150px;display:grid;place-items:center;font-size:64px;background:repeating-radial-gradient(circle at 50% 120%,#041c4a 0 10px,#0a2f7a 10px 20px)}
+.pfp{height:150px;display:grid;place-items:center;font-size:72px;color:#bfefff;background:repeating-radial-gradient(circle at 50% 120%,#041c4a 0 10px,#0a2f7a 10px 20px)}
+.pfp svg{filter:drop-shadow(0 0 12px var(--c))}
 a{color:var(--c)}a:hover{color:var(--p)}
-ul{list-style:none;padding:0}li{padding:3px 0;border-bottom:1px dotted #1b3a6b}li:before{content:"★ ";color:var(--p)}
-.scr{height:46px;background:#000;border:1px inset #335;display:flex;align-items:center;padding:0 10px;overflow:hidden;white-space:nowrap;font-family:monospace;color:#7fffd4}
+ul{list-style:none;padding:0}li{padding:3px 0;border-bottom:1px dotted #1b3a6b;display:flex;gap:6px;align-items:baseline}li>svg{color:var(--p);flex:none;font-size:10px}
+.scr{height:46px;background:#000;border:1px inset #335;display:flex;align-items:center;padding:0 10px;overflow:hidden;white-space:nowrap;font-family:"Courier New",monospace;color:#7fffd4}
 .scr span{animation:mq 12s linear infinite;display:inline-block;padding-left:100%}
 @keyframes mq{to{transform:translateX(-100%)}}
-.ctl{display:flex;gap:8px;margin-top:8px}
-.ctl b{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;background:radial-gradient(circle at 35% 30%,#bfefff,var(--b) 60%,#061a5c);box-shadow:0 0 8px var(--c)}
+.ctl{display:flex;gap:8px;margin-top:8px;align-items:center}
+.ctl b{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:14px;background:radial-gradient(circle at 35% 30%,#bfefff,var(--b) 60%,#061a5c);box-shadow:0 0 8px var(--c)}
 .bars{display:flex;gap:2px;align-items:end;height:30px;margin-left:auto}
 .bars i{width:5px;background:var(--c);animation:eq .6s ease-in-out infinite alternate}
 @keyframes eq{from{height:15%}to{height:100%}}
-.err{position:absolute;right:20px;top:90px;width:220px;background:#d4d0c8;color:#000;border:2px outset #fff;box-shadow:4px 4px 0 #000;transform:rotate(3deg);z-index:3}
+.err{position:absolute;right:20px;top:90px;width:220px;background:#d4d0c8;color:#000;border:2px outset #fff;box-shadow:4px 4px 0 #000;transform:rotate(3deg);z-index:3;font-family:Tahoma,Verdana,sans-serif}
 .err h4{background:linear-gradient(90deg,#0a246a,#3a6ea5);color:#fff;padding:3px 6px;font-size:11px}
-.err p{padding:10px;font-size:11px}
+.err p{padding:10px;font-size:11px;display:flex;gap:8px}
+.err p svg{flex:none;font-size:26px}
+.err .btns{display:flex;gap:6px;margin-top:8px}
+.err .btns u{text-decoration:none;border:2px outset #fff;padding:2px 10px;background:#d4d0c8}
 .dot{color:#5f5;animation:tw 1s steps(2) infinite}
 .aka{color:var(--c);font-size:11px;letter-spacing:.1em}
-@media(max-width:700px){.grid{grid-template-columns:1fr}.err{display:none}}
-@media print{body:before,.rings,.star{display:none}}
+/* about: profile survey */
+.q{display:grid;grid-template-columns:auto 1fr;font-size:13px}
+.q dt,.q dd{padding:6px 8px;border-bottom:1px dotted #1b3a6b}
+.q dt{color:var(--p);font-size:10px;letter-spacing:.15em;text-transform:uppercase;white-space:nowrap;padding-top:8px}
+.q dd{margin:0}
+.q dd b{color:#fff}
+.load{margin-top:10px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--c)}
+.load .bar{height:12px;border:1px solid var(--c);margin-top:4px;padding:1px}
+.load .bar i{display:block;height:100%;width:87%;background:repeating-linear-gradient(90deg,var(--c) 0 8px,transparent 8px 10px);animation:ld 3s steps(12) infinite}
+@keyframes ld{from{width:20%}to{width:87%}}
+@media(max-width:700px){
+ body{font-size:14px;padding-top:20px}
+ .grid{grid-template-columns:1fr;gap:0}
+ h1{font-size:clamp(64px,22vw,110px)}
+ .rings{width:300px;height:300px;right:-110px;top:-90px}
+ .rings.two{left:-120px;bottom:-140px}
+ .err{position:relative;right:auto;top:auto;width:auto;max-width:300px;transform:rotate(-1.5deg);margin:0 0 16px auto}
+ li{padding:8px 0}
+ .q{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+@media print{body:before,.fx{display:none}}
 </style></head><body>
-<div class="rings"></div><div class="rings two"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="star" viewBox="0 0 24 24"><path d="M12 1.5l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.6l-6.4 3.5L7 14l-5.3-5 7.2-.9z"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M12 0c.8 6.6 4.6 10.9 12 12-7.4 1.1-11.2 5.4-12 12-.8-6.6-4.6-10.9-12-12C7.4 10.9 11.2 6.6 12 0z"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></symbol>
+<symbol id="ff" viewBox="0 0 24 24"><path d="M2 4l10 8-10 8zM12 4l10 8-10 8z"/></symbol>
+<symbol id="rw" viewBox="0 0 24 24"><path d="M22 4L12 12l10 8zM12 4L2 12l10 8z"/></symbol>
+<symbol id="warn" viewBox="0 0 24 24"><path fill="#f5c400" stroke="#000" stroke-width="1" d="M12 2L23 21H1z"/><path d="M11 8h2v7h-2zM11 17h2v2h-2z" fill="#000"/></symbol>
+<symbol id="phones" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-9 9v6a3 3 0 0 0 3 3h2v-8H5v-1a7 7 0 0 1 14 0v1h-3v8h2a3 3 0 0 0 3-3v-6a9 9 0 0 0-9-9z"/></symbol>
+</svg>
+<div class="fx"><div class="rings"></div><div class="rings two"></div></div>
 <div class="wrap">
 <h1>till</h1>
-<div class="err"><h4>till.exe</h4><p>⚠ Too many hobbies detected. Continue anyway?<br><br><u>OK</u> &nbsp; <u>Also OK</u></p></div>
+<div class="err"><h4>till.exe</h4><p><svg class="i"><use href="#warn"/></svg><span>Too many hobbies detected. Continue anyway?<span class="btns"><u>OK</u><u>Also OK</u></span></span></p></div>
 <div class="grid">
 <div>
-<div class="box"><h3>me <span>[x]</span></h3><div class="pfp">🎧</div><div class="in"><div class="aka">aka rebootedtill</div>Mood: <b>automating things</b><br><span class="dot">●</span> <span id="on">3</span> users online</div></div>
+<div class="box"><h3>me <span>[x]</span></h3><div class="pfp"><svg class="i"><use href="#phones"/></svg></div><div class="in"><div class="aka">aka rebootedtill</div>Mood: <b>automating things</b><br><span class="dot">●</span> <span id="on">3</span> users online</div></div>
 <div class="box"><h3>find till</h3><div class="in"><ul>
-<li><a href="https://x.com/rebootedtill">twitter</a> @rebootedtill</li>
-<li><a href="https://www.tiktok.com/@jazevfx">tiktok</a> @jazevfx</li>
-<li><a href="https://github.com/rebootedtill">github</a></li>
-<li><a href="https://rebootedtill.straw.page/">strawpage</a></li></ul></div></div>
+<li><svg class="i"><use href="#star"/></svg><span><a href="https://x.com/rebootedtill">twitter</a> @rebootedtill</span></li>
+<li><svg class="i"><use href="#star"/></svg><span><a href="https://www.tiktok.com/@jazevfx">tiktok</a> @jazevfx</span></li>
+<li><svg class="i"><use href="#star"/></svg><span><a href="https://github.com/rebootedtill">github</a></span></li>
+<li><svg class="i"><use href="#star"/></svg><span><a href="https://rebootedtill.straw.page/">strawpage</a></span></li></ul></div></div>
 </div>
 <div>
-<div class="box"><h3>now playing <span>▶</span></h3><div class="in"><div class="scr"><span>♪ Make Me (Franky Rizardo Remix) ♪ ~ on repeat ~</span></div>
-<div class="ctl"><b>◀◀</b><b>▶</b><b>▶▶</b><div class="bars"><i></i><i style="animation-delay:.2s"></i><i style="animation-delay:.4s"></i><i style="animation-delay:.1s"></i><i style="animation-delay:.3s"></i></div></div></div></div>
-<div class="box"><h3>about me</h3><div class="in">I spend two hours automating a five‑minute task. I can name your favourite typeface from across the room. Kiwi on pizza is good, actually.</div></div>
-<div class="box"><h3>things i made</h3><div class="in"><ul><li><a href="https://github.com/rebootedtill/NotionSync">NotionSync</a> — keeps Notion in sync</li><li><a href="https://github.com/rebootedtill/Pryas-Escape-Plan">Pryas Escape Plan</a> — a little game</li></ul></div></div>
+<div class="box"><h3>now playing <span><svg class="i"><use href="#play"/></svg></span></h3><div class="in"><div class="scr"><span>&#9834;&#xFE0E; Make Me (Franky Rizardo Remix) &#9834;&#xFE0E; ~ on repeat ~</span></div>
+<div class="ctl"><b><svg class="i"><use href="#rw"/></svg></b><b><svg class="i"><use href="#play"/></svg></b><b><svg class="i"><use href="#ff"/></svg></b><div class="bars"><i></i><i style="animation-delay:.2s"></i><i style="animation-delay:.4s"></i><i style="animation-delay:.1s"></i><i style="animation-delay:.3s"></i></div></div></div></div>
+<div class="box"><h3>about me <span>survey.txt</span></h3><div class="in">
+<dl class="q">
+<dt>currently</dt><dd>spending <b>2 hrs</b> automating a <b>5 min</b> task</dd>
+<dt>superpower</dt><dd>naming your typeface from across the room</dd>
+<dt>hot take</dt><dd>kiwi on pizza. fight me</dd>
+<dt>building</dt><dd>NotionSync v2</dd>
+<dt>location</dt><dd>Jena, DE · <span id="clk"></span> here</dd>
+</dl>
+<div class="load">loading personality…<div class="bar"><i></i></div></div>
+</div></div>
+<div class="box"><h3>things i made</h3><div class="in"><ul><li><svg class="i"><use href="#star"/></svg><span><a href="https://github.com/rebootedtill/NotionSync">NotionSync</a> — keeps Notion in sync</span></li><li><svg class="i"><use href="#star"/></svg><span><a href="https://github.com/rebootedtill/Pryas-Escape-Plan">Pryas Escape Plan</a> — a little game</span></li></ul></div></div>
 </div></div>
 </div>
 <script>
-for(let i=0;i<14;i++){const s=document.createElement('div');s.className='star';s.textContent=Math.random()>.5?'★':'✦';Object.assign(s.style,{left:Math.random()*100+'vw',top:Math.random()*100+'vh',fontSize:8+Math.random()*22+'px',animationDelay:Math.random()*2+'s'});document.body.append(s)}
+const fx=document.querySelector('.fx');
+for(let i=0;i<14;i++){const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('class','star');s.innerHTML='<use href="#'+(Math.random()>.5?'star':'spark')+'"/>';s.style.cssText='left:'+Math.random()*95+'%;top:'+Math.random()*95+'%;font-size:'+(8+Math.random()*20)+'px;animation-delay:'+Math.random()*2+'s';fx.append(s)}
 // decorative counter (not a real visitor count)
 const on=document.getElementById('on');let n=2+Math.floor(Math.random()*5);on.textContent=n;setInterval(()=>{n=Math.max(1,n+(Math.random()<.5?-1:1));on.textContent=n},4000);
+const c=document.getElementById('clk');const t=()=>c.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Europe/Berlin',hour:'2-digit',minute:'2-digit'});t();setInterval(t,10000);
 </script>
 </body></html>
